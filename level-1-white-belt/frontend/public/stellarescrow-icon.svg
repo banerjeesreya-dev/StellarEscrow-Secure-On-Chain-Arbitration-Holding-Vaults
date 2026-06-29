@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+  <!-- Elegant Shield Shield -->
+  <path d="M50,12 C65,12 80,18 80,35 C80,60 50,88 50,88 C50,88 20,60 20,35 C20,18 35,12 50,12 Z" fill="url(#goldGrad)" stroke="#78350f" stroke-width="2" />
+  <!-- Lock Icon inside shield -->
+  <rect x="36" y="44" width="28" height="22" rx="4" fill="#ffffff" />
+  <path d="M42,44 V36 C42,31.5 45.5,28 50,28 C54.5,28 58,31.5 58,36 V44" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" />
+  <circle cx="50" cy="55" r="3" fill="#78350f" />
+</svg>
