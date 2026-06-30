@@ -80,8 +80,9 @@ graph TD
    ```
 
 ### ⚙️ Verification Details
-- **Deployed Contract Address:** `CC3RSTELLAESCROW...`
-- **Transaction Hash (Stellar Explorer):** `b88ef97cbd983b618991c0b39e6a0d2f1be7399a9b6c161cd5d7f12e88a38b8c`
+Soroban contract ID - CC2UJP6YAUW5WXAYOM2227FUYHPY5S2IXMSMC65SVLF6ZHOAVFKVBTDH
+
+Transaction Hash: d7067c29deaea5d8397d2d974d117b2cbb91e68f1b774541816e69ec86235405
 
 ### 📸 Submission Screenshots
 
